@@ -16,6 +16,14 @@ module.exports = {
       'advanced/browser-quirks',
       {
         type: 'category',
+        label: '@simplewebauthn/browser',
+        description: 'Advanced functionality specific to @simplewebauthn/browser',
+        items: [
+          'advanced/browser/override-options',
+        ],
+      },
+      {
+        type: 'category',
         label: '@simplewebauthn/server',
         description: 'Advanced functionality specific to @simplewebauthn/server',
         items: [
