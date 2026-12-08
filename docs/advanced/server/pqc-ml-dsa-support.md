@@ -32,6 +32,7 @@ const supportedPublicKeyAlgorithms: number[] = [
   COSEALG.ML_DSA_87,
   COSEALG.ML_DSA_65,
   COSEALG.ML_DSA_44,
+  COSEALG.ES384,
   COSEALG.EdDSA,
   COSEALG.ES256,
   COSEALG.RS256,
