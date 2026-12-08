@@ -1,5 +1,5 @@
 ---
-title: Override Options
+title: Options Overrides
 ---
 
 :::caution
@@ -14,7 +14,7 @@ The good news is that escape hatches exist in both `startRegistration()` and `st
 
 ## Registration
 
-The `overrideCreateOptions()` argument is a callback that can be passed to `startRegistration()` to intercept and modify the options that this method is just about to pass into `navigator.credentials.create()`:
+The `overrideCreateOptions` argument is a callback that can be passed to `startRegistration()` to intercept and modify the options that this method is just about to pass into `navigator.credentials.create()`:
 
 ```ts
 import { startRegistration } from '@simplewebauthn/browser';
@@ -34,7 +34,7 @@ const authResponse = await startRegistration({
 
 ## Authentication
 
-The `overrideGetOptions()` argument is a callback that can be passed to `startAuthentication()` to intercept and modify the options that this method is just about to pass into `navigator.credentials.get()`:
+The `overrideGetOptions` argument is a callback that can be passed to `startAuthentication()` to intercept and modify the options that this method is just about to pass into `navigator.credentials.get()`:
 
 ```ts
 import { startAuthentication } from '@simplewebauthn/browser';

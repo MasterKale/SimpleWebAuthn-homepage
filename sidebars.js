@@ -19,7 +19,7 @@ module.exports = {
         label: '@simplewebauthn/browser',
         description: 'Advanced functionality specific to @simplewebauthn/browser',
         items: [
-          'advanced/browser/override-options',
+          'advanced/browser/options-override',
         ],
       },
       {
